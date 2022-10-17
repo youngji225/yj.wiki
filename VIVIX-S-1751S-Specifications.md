@@ -155,3 +155,28 @@ __Humidity__ | 30%&nbsp;~&nbsp;85%&nbsp;(Non-condensing) | 10%&nbsp;~&nbsp;90%&n
 __Atmospheric Pressure__ | 70&nbsp;~&nbsp;106kPa | 50&nbsp;~&nbsp;106kPa
 __Shock__ | 20G | 25G
 __Vibration__ | 2G | 5G
+
+# Performance
+## FXRD-1751SB&nbsp;(Gadox)
+<li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard </li>
+<li>The typical values are for reference only. </li>
+<li> Method: Set 17” x 17” area as a unit size, define top/middle/bottom position, then measure performance for each position.<br>&nbsp;&nbsp;&nbsp;&nbsp; X-ray beam should be perpendicular to the surface of detector.</li><br><br>
+
+
+Parameter | Unit | Minimum | Typical | Maximum
+:--- | :--- | :--- | :--- | :--- |
+__Dark Noise__ | cts | - | 4 | 5
+__Offset&nbsp;(Black image)__ | cts | 1500 | - | 3500
+__Sensitivity at G=1__ | cts/uGy | 400 | 500 | 550
+__Quantum Limited Dose__ | uGy | - | - | 0.3
+__Max.Exposure Level__ | uGy | 110 | - | -
+__Dynamic Range__ | a.u | 400 | - | -
+__MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 81<br>56<br>22<br>9 | 83<br>58<br>24<br>10 | -<br>-<br>-<br>-
+__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 29<br>22<br>11<br>4 | 33<br>26<br>15<br>6 | -<br>-<br>-<br>-
+
+
+<br>
+
+<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$Dynamic Range=Max.Exposure Level / Quantum Limited Dose$$ |
+--|:--|
+
