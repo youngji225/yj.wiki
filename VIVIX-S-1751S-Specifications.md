@@ -44,7 +44,7 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 
 
 # Information
-## Document Guide<br>
+## Document Guide
 This specifications guide is made for the service engineers who install and diagnose __VIVIX-S 1751S__ detector made by Vieworks. The field engineers in each serviced area can improve service quality by understanding various contents of this guide, which are not included in the user manual.
 <br>
 <br>
@@ -53,5 +53,26 @@ This document is intended for customers who use the __VIVIX-S 1751S__ detector.<
 ### Symbols<br>
 This product should be operated under the safety instructions with the warning or caution symbol in this manual. It is important for you to read and understand the contents to operate the products safely.<br><br>
 __Caution and Warning__<br>
-| <img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC3.png" width="50" height="35"/> |  This symbol is used to indicate a potentially hazardous situation that may cause death, personal injury, or substantial property damage if the instructions are ignored. Users should be well acquainted with this symbol and the related contents. |
---- | :---
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC3.png" width="60" height="35"/>|<li> This symbol is used to indicate a potentially hazardous situation that may cause death, personal injury, or substantial property damage if the instructions are ignored. Users should be well acquainted with this symbol and the related contents.</li>|
+---|:---|
+<br>
+
+__Information__<br>
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="40" height="35"/>|<li> This symbol is used for indicating product related references and supplementary information. Users are recommended to read the sentences with this notice carefully.</li>|
+--|:--|
+<br>
+
+### Notations<br>
+__Bold Types__<br>
+Words in bold indicate products terms, or the sentences which are needed to transmit clear meaning to the customers. <br><br>
+## Revision History<br>
+
+
+| Ver. | Date | Description 
+--- | --- | ---
+__1.0__ | 2020-02-24 | Initial Release
+__1.1__ | 2020-11-12 | <li> Added the production plant address </li>
+__1.2__ | 2020-12-29 | <li> Changed the production plant address </li>
+
+
+
