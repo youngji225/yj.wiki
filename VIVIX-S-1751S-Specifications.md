@@ -231,6 +231,7 @@ __IEC 62366__ | Medical device – Part 1: Application of usability engineering 
 __ISO 14971:2012__ | Medical Device- Application of risk management to medical devices.
 
 <br>
+__European Union__<br>
 
 Item | 　
 :--- | :---
