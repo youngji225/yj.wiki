@@ -177,6 +177,66 @@ __DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/m
 
 <br>
 
-<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$Dynamic Range=Max.Exposure Level / Quantum Limited Dose$$ |
+<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+--|:--|
+<br>
+
+# Defect
+## Defect Type
+Type | Description
+:--- | :---
+__Single Defect__ | Isolated defects, adjacent pixels are normal. (Class 0)
+__Cluster Defect__ | More than consecutive 2 pixels are defected. (Class 1~Class 8)
+__Line Defect__ | Defects occur horizontal direction from left ro right, or vertical direction from top to bottom.
+
+<br>
+
+![](https://github.com/youngji225/yj/blob/main/%EC%BA%A1%EC%B2%982.JPG) <br>
+
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li> No cluster defects are allowed over 3x3 pixels.</li>|
 --|:--|
 
+## Defect Allowance
+
+Item | Unit | Value
+:--- | :--- | :---
+__Total number of pixel defects__ | cts | Max. 150,000 pixels
+__Number of line defects__ | cts | Max. 30 lines
+__Number of normal lines between two bad lines__ | cts | Min. 3 lines
+
+
+# Regulatory Information
+## Medical Equipment Classification
+Item | 　
+:--- | :---
+__Type of protection against electrical shock__ | Class I
+__Degree of protection against electrical shock__ | Operator accessible
+__Degree of protection against ingress of water__ | IPX0
+__Operation mode__ | Continuous operation
+__Flammable anesthetics__ | Do not combine with air, oxygen, or nitrous oxide.
+
+<br>
+
+## Product Safety Standard
+__U.S.A&nbsp;/&nbsp;Canada__<br>
+
+Item | 　
+:--- | :---
+__IEC 60601-1:2012 (ed. 3.1)__ | Medical electrical equipment- Part 1: General requirements for safety.
+__UL 60601-1 (ed. 3.1)__ | -
+__CAN/CSA-C22.2 NO. 60601-1:14__ | Medical electrical equipment –Part 1: General requirements for basic safety and essential performance.
+__IEC 60601-1-2:2014 (ed.4)__ | Medical electrical equipment-Part 1-2: Collateral standard: Electromagnetic compatibility.
+__IEC 62304:2006__ | Medical device software-software life cycle processes.
+__IEC 62366__ | Medical device – Part 1: Application of usability engineering to medical devices.
+__ISO 14971:2012__ | Medical Device- Application of risk management to medical devices.
+
+<br>
+
+Item | 　
+:--- | :---
+__MDD (Medical Device Directive)__ | (93/42/EEC as amended by 2007/47/EC) Medical Device Directive.
+__EN ISO 13485:2012__ | Medical devices – Quality Management systems – Requirements for regulatory purposes
+__IEC 60601-1: 2012(ed.3.1)__ | Medical electrical equipment- Part1: General requirements for safety.
+__IEC 60601-1-2:2014 (ed.4)__ | Medical electrical equipment-Part 1-2: Collateral standard: Electromagnetic compatibility- Requirements and tests.
+__IEC 62304:2006__ | Medical device software-software life cycle processes.
+__ISO 14971:2012__ | Medical Device- Application of risk management to medical devices.
