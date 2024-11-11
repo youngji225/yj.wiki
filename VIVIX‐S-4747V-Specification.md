@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="200" height="550" src="https://github.com/youngji225/yj/blob/main/FXRD-4747V%20%EC%BB%A4%EB%B2%84%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg">
+  <img width="550" height="550" src="https://github.com/youngji225/yj/blob/main/FXRD-4747V%20%EC%BB%A4%EB%B2%84%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg">
 </p>
 
 ![](https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC2.png) <br>
