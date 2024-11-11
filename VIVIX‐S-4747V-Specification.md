@@ -31,6 +31,9 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 **3. [Performance](#Performance)**<br>
 &nbsp;&nbsp;3.1 [FXRD-4747VA (Csl-type A)](#FXRD-4747VA-Csl-type-A)<br>
 <br>
+&nbsp;&nbsp;3.2 [FXRD-4747VA PLUS (Csl-type B)](#FXRD-4747VA-PLUS-Csl-type-B)<br>
+<br>
+&nbsp;&nbsp;3.3 [FXRD-4747VB (Gadox](#FXRD-4747VB-Gadox)<br>
 **4. [Defect](#Defect)**<br>
 &nbsp;&nbsp;4.1 [Defect Type](##Defect-Type)<br>
 &nbsp;&nbsp;4.2 [Defect Allowance](##Defect-Allowance)<br>
