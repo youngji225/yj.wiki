@@ -55,12 +55,12 @@ This document is intended for customers who use the __VIVIX-S 4747V__ detector.<
 ### 1.1.2 Symbols<br>
 This product should be operated under the safety instructions with the warning or caution symbol in this manual. It is important for you to read and understand the contents to operate the products safely.<br><br>
 __Caution and Warning__<br>
-|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC3.png" width="70" height="50"/>|<li> This symbol is used to indicate a potentially hazardous situation that may cause death, personal injury, or substantial property damage if the instructions are ignored. Users should be well acquainted with this symbol and the related contents.</li>|
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC3.png" width="80" height="50"/>|<li> This symbol is used to indicate a potentially hazardous situation that may cause death, personal injury, or substantial property damage if the instructions are ignored. Users should be well acquainted with this symbol and the related contents.</li>|
 ---|:---|
 <br>
 
 __Information__<br>
-|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li> This symbol is used for indicating product related references and supplementary information. Users are recommended to read the sentences with this notice carefully.</li>|
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="80" height="50"/>|<li> This symbol is used for indicating product related references and supplementary information. Users are recommended to read the sentences with this notice carefully.</li>|
 --|:--|
 <br>
 
@@ -79,7 +79,7 @@ __1.3__ | 2024-05-17 | <li> Deleted the address of the European representative <
 
 <br>
 
-### Contact Us<br>
+## 1.3 Contact Us<br>
 For any comments or inquiries regarding this document and relevant products, contact via email below.<br>
 | Item | Contents |
 --- | ---
@@ -89,9 +89,9 @@ __E-mail__ | [CustomerSupport@vieworks.com](mailto:CustomerSupport@vieworks.com)
 
 ***
 
-# Products<br>
-## Detector
-### Specification<br>
+# 2 Products<br>
+## 2.1 Detector
+### 2.1.1 Specification<br>
 | Item | Specifications|
 :--- | :--- 
 __Model__ | <li>FXRD-4747VA (Csl type A)</li><br><li>FXRD-4747VA PLUS (CSl type B)</li><br><li>FXRD-4747VB (Gadox)</li>
@@ -116,24 +116,11 @@ __Image Transfer__ | 	16 bit Digital Output Ethernet (1000BASE-T)
 __Data Transmission Rate__ | Max. 1Gbps
 
 
-
-
-__Values by Field of View__
-Field of View | 17” x 51" | 17" x 34" | 17" x 17" |
-:--- | :--- | :--- | :--- 
-__Active Area (H x V)__ | 430.08㎜ × 1290.24㎜ | 430.08㎜ × 860.16㎜ | 430.08㎜ × 430.08㎜
-__Active Array__ | 3072 x 9216 pixels | 3072 x 6144 pixels | 3072 x 3072 pixels
-__Effective Area (H x V)__ | 428.4㎜ ×1288.0㎜ | 428.4㎜ × 855.4㎜ | 428.4㎜ × 425.6㎜
-__Effective Array__ | 3060 x 9200pixels | 3060 x 6110pixels | 3060 x 3040pixels
-__Panel Overlap Length__ | Max. 52 pixels | Max. 26 pixels | N/A
-__Scintillator Overlap Length__ | Max. 8 pixels | Max. 4 pixels | N/A
-__Pixel value ratio of panel overlapping area__ | 75-120% | 75-120%< | N/A
-__Image Acquisition and Transfer Time__ <br> __(excluding post image processing time)__ | 8 sec. | 8 sec. | 6 sec.
-
 <br>
 
-### Drawing Sheet
-![](https://github.com/youngji225/yj/blob/main/%EC%BA%A1%EC%B2%98.JPG)<br>
+### 2.1.2 Drawing Sheet
+__FXRD-4747VA / FXRD-4747VA PLUS / FXRD-4747VB__<br>
+![](https://github.com/youngji225/yj/blob/main/2.1.2%20Drawing%20Sheet.png)<br>
 
 Item | Description
 :--- | :---
