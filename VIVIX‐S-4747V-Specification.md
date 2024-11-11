@@ -74,7 +74,8 @@ Words in bold indicate products terms, or the sentences which are needed to tran
 --- | --- | ---
 __1.0__ | 2022-10-28 | Initial Release
 __1.1__ | 2023-03-15 |  <li>Changed cover image</li><br> <li>Changed 2.1.1 Specifications</li><br><li>Changed 2.1.2 Drawing Sheet</li><br><li>Changed 2.1.3 Functions</li>       
-__1.2__ | 2020-12-29 | <li> Changed the production plant address </li>
+__1.2__ | 2023-07-21 | <li> Changed 2.1.1 Specification </li>
+__1.3__ | 2024-05-17 | <li> Deleted the address of the European representative </li>
 
 <br>
 
@@ -93,7 +94,7 @@ __E-mail__ | [CustomerSupport@vieworks.com](mailto:CustomerSupport@vieworks.com)
 ### Specification<br>
 | Item | Specifications|
 :--- | :--- 
-__Model__ |FXRD-4747VA (Gadox)
+__Model__ | <li>FXRD-4747VA (Csl type A)</li><br><li>FXRD-4747VA PLUS (CSl type B)</li><br><li>FXRD-4747VB (Gadox)</li>
 __Image Sensor__ | TFT: a-Si (Amorphous Silicon)
 __X-ray Scintillator type__ | Gd2O2S:Tb (Gadolinium Oxysulfide)
 __Pixel Pitch__ | 0.14㎜ (140 ㎛)
