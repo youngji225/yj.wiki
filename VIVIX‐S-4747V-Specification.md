@@ -129,7 +129,7 @@ __FXRD-4747VA / FXRD-4747VA PLUS / FXRD-4747VB__<br>
 　 | Name | Description
 :---| :--- | :---
 __1__ | __Main Interface Cable Port__ | <li>Used for wired connection between a detector and IO BOX.</li>
-| __2__ | __Status Light [Transmission]__<br>__Status Light [STATUS]__<br>__Status Light [POWER]__ | <li>Detector communication and transmission status (orange-green flashing)</li><br><li>Detector Boot status (orange)</li><br><li> Power on state (green)</li> |
+| __2__ | __Status Light [Transmission]__<br>__Status Light [STATUS]__<br>__Status Light [POWER]__ | Detector communication and transmission status (orange-green flashing)<br>Detector Boot status (orange)<br> Power on state (green)|
 
 
 <br>
@@ -230,31 +230,31 @@ __Line Defect__ | Defects occur horizontal direction from left ro right, or vert
 
 ![](https://github.com/youngji225/yj/blob/main/%EC%BA%A1%EC%B2%982.JPG) <br>
 
-|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/>|<li> No cluster defects are allowed over 3x3 pixels.</li>|
+|<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="80" height="50"/>|<li> No cluster defects are allowed over 3x3 pixels.</li>|
 --|:--|
 
-## Defect Allowance
+## 4.2 Defect Allowance
 
 Item | Unit | Value
 :--- | :--- | :---
-__Total number of pixel defects__ | cts | Max. 150,000 pixels
-__Number of line defects__ | cts | Max. 30 lines
+__Total number of pixel defects__ | cts | Max. 50,000 pixels
+__Number of line defects__ | cts | Max. 10 lines
 __Number of normal lines between two bad lines__ | cts | Min. 3 lines
 
 
-# Regulatory Information
-## Medical Equipment Classification
+# 5. Regulatory Information
+## 5.1 Medical Equipment Classification
 Item | 　
 :--- | :---
 __Type of protection against electrical shock__ | Class I
 __Degree of protection against electrical shock__ | Operator accessible
 __Degree of protection against ingress of water__ | IPX0
 __Operation mode__ | Continuous operation
-__Flammable anesthetics__ | Do not combine with air, oxygen, or nitrous oxide.
+__Flammable anesthetics__ | Not suitable for use in the presence of a flammable anesthetic mixture with air or with oxygen or nitrous oxide.
 
 <br>
 
-## Product Safety Standard
+##5.2 Product Safety Standard
 __U.S.A&nbsp;/&nbsp;Canada__<br>
 
 Item | 　
@@ -273,7 +273,7 @@ __European Union__<br>
 
 Item | 　
 :--- | :---
-__MDD (Medical Device Directive)__ | (93/42/EEC as amended by 2007/47/EC) Medical Device Directive.
+
 __EN ISO 13485:2012__ | Medical devices – Quality Management systems – Requirements for regulatory purposes
 __IEC 60601-1: 2012(ed.3.1)__ | Medical electrical equipment- Part1: General requirements for safety.
 __IEC 60601-1-2:2014 (ed.4)__ | Medical electrical equipment-Part 1-2: Collateral standard: Electromagnetic compatibility- Requirements and tests.
