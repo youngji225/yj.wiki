@@ -96,20 +96,25 @@ __E-mail__ | [CustomerSupport@vieworks.com](mailto:CustomerSupport@vieworks.com)
 :--- | :--- 
 __Model__ | <li>FXRD-4747VA (Csl type A)</li><br><li>FXRD-4747VA PLUS (CSl type B)</li><br><li>FXRD-4747VB (Gadox)</li>
 __Image Sensor__ | TFT: a-Si (Amorphous Silicon)
-__X-ray Scintillator type__ | Gd2O2S:Tb (Gadolinium Oxysulfide)
+__X-ray Scintillator type__ | <li>FXRD-4747VA: Csl type A</li><br><li>FXRD-4747VA PLUS: CSl type B</li><br><li>FXRD-4747VB: Gd2O2S:Tb (Gadolinium oxysulfide)</li>
 __Pixel Pitch__ | 0.14㎜ (140 ㎛)
-__Grayscale__ | 16bit
-__Spatial Resolution__ | Min. 3.5 lp/㎜
-__Recommended Cycle Time__ | 15 sec.
-__Energy Range__ | 40 to 150kVp
-__X-ray Synchronization Control__ | <li> AED(Auto Exposure Detect)</li><li>DR Trigger(External line trigger)</li>
-__Rated Power Supply__ | DC+24V, Max. 3A&nbsp;(Powered by PCU with a DC power cable)
-__Power Comsumption__ | Max.72W
-__Dimensions (H X W X D)__ | 1357.0mm x 532.0mm x 30.0mm
-__Weight__ | 19.7kg
-__Image Transfer__ | Gigabit Ethernet (1000BASE-T)
+__Field of View__ | <li> 47cm x 47cm </li>
+__Active Area (H x V)__ | <li> 465.92㎜ × 465.92㎜ </li>
+__Active Array__ | <li> 3328 x 3328 pixels</li>
+__Effective Area__ | <li>FXRD-4747VA: 462.56㎜ x 462.56㎜</li><br><li>FXRD-4747VA PLUS: 462.56㎜ x 462.56㎜</li><br><li>FXRD-4747VB: 462.56㎜ x 462.56㎜ (minimum)</li>
+__Grayscale__ | <li>16bit</li>
+__Spatial Resolution__ | <li>Min. 3.5 lp/㎜</li>
+__Image Acquisition Time (Wired)__ | <li>2-3 sec. </li>
+__Recommended Cycle Time__ | <li>15 sec.</li>
+__X-ray Synchronization Control__ | <li>AED (Automatic Exposure Detection)</li><br><li>DR Trigger (External line trigger)</li><br><li>Passive Trigger (External line trigger)</li>
+__Autogatic Exposure Control (AEC)__ | <li> Built-in AEC support (without AEC Sensor) </li>
+__Rated Power Supply__ | DC+24V, Max. 1A
+__Power Comsumption__ | Max.24W
+__Dimensions (H X W X D)__ | <li>495㎜ × 495㎜ × 15.5㎜</li>
+__Weight__ | <li>FXRD-4747VA: 5.3kg</li><br><li>FXRD-4747VA PLUS: 5.45kg</li><br><li>FXRD-4747VB: 5.25kg</li>
+__Image Transfer__ | 	16 bit Digital Output Ethernet (1000BASE-T)
 __Data Transmission Rate__ | Max. 1Gbps
-__Scan Model__ | <li>Full Area Scan (17” x 51”)</li><li>Partial Area Scan(17"x17"),(17"x34")<br>&nbsp;&nbsp;-Divided into Top, Middle, Bottom according to the position
+
 
 
 
