@@ -129,7 +129,9 @@ __FXRD-4747VA / FXRD-4747VA PLUS / FXRD-4747VB__<br>
 　 | Name | Description
 :---| :--- | :---
 __1__ | __Main Interface Cable Port__ | <li>Used for wired connection between a detector and IO BOX.</li>
-__2&nbsp;(Top/Middle/Bottom)__ | __Status Light [Transmission]__<br>__Status Light [STATUS]__<br>Status Light [POWER]__| <li>Detector communication and transmission status (orange-green flashing)</li><br><li>Detector Boot status (orange)</li><br><li>Power on state (green)</li>
+| __2 (Top/Middle/Bottom)__ | __Status Light [Transmission]__<br>__Status Light [STATUS]__<br>__Status Light [POWER]__ | 
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| - Detector communication and transmission status (orange-green flashing) <br> - Detector Boot status (orange) <br> - Power on state (green) |
 
 
 <br>
