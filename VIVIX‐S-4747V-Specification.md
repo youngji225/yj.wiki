@@ -72,8 +72,9 @@ Words in bold indicate products terms, or the sentences which are needed to tran
 
 | Ver. | Date | Description 
 --- | --- | ---
-__1.0__ | 2020-02-24 | Initial Release
-__1.1__ | 2020-11-12 | <li> Added the production plant address </li>
+__1.0__ | 2022-10-28 | Initial Release
+__1.1__ | 2023-03-15 | <li> Changed cover image </li>
+                     | <li> Changed 2.1.1 Specification </li>  
 __1.2__ | 2020-12-29 | <li> Changed the production plant address </li>
 
 <br>
