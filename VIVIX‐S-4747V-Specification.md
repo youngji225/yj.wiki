@@ -29,7 +29,7 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.4 [Use Environment](###Use-Environment)<br>
 <br>
 **3. [Performance](#Performance)**<br>
-&nbsp;&nbsp;3.1 [FXRD-4747VA"(Csl-type A)"](##FXRD'-'4747VA-(Csl-type A))<br>
+&nbsp;&nbsp;3.1 [FXRD-4747VA (Csl-type A)](#FXRD-4747VA-Csl-type-A)<br>
 <br>
 **4. [Defect](#Defect)**<br>
 &nbsp;&nbsp;4.1 [Defect Type](##Defect-Type)<br>
