@@ -45,14 +45,14 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 
 
 
-# Information
-## Document Guide
+# 1. Information
+## 1.1 Document Guide
 This specifications guide is made for the service engineers who install and diagnose __VIVIX-S 4747V__ detector made by Vieworks. The field engineers in each serviced area can improve service quality by understanding various contents of this guide, which are not included in the user manual.
 <br>
 <br>
-### Target
+### 1.1.1 Target
 This document is intended for customers who use the __VIVIX-S 4747V__ detector.<br><br>
-### Symbols<br>
+### 1.1.2 Symbols<br>
 This product should be operated under the safety instructions with the warning or caution symbol in this manual. It is important for you to read and understand the contents to operate the products safely.<br><br>
 __Caution and Warning__<br>
 |<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC3.png" width="70" height="50"/>|<li> This symbol is used to indicate a potentially hazardous situation that may cause death, personal injury, or substantial property damage if the instructions are ignored. Users should be well acquainted with this symbol and the related contents.</li>|
@@ -64,10 +64,10 @@ __Information__<br>
 --|:--|
 <br>
 
-### Notations<br>
+### 1.1.3 Notations<br>
 __Bold Types__<br>
 Words in bold indicate products terms, or the sentences which are needed to transmit clear meaning to the customers. <br><br>
-## Revision History<br>
+## 1.2 Revision History<br>
 
 
 | Ver. | Date | Description 
