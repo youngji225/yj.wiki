@@ -122,62 +122,104 @@ __Data Transmission Rate__ | Max. 1Gbps
 __FXRD-4747VA / FXRD-4747VA PLUS / FXRD-4747VB__<br>
 ![](https://github.com/youngji225/yj/blob/main/2.1.2%20Drawing%20Sheet.png)<br>
 
-Item | Description
-:--- | :---
-__Dimensions(HxWxD)__ | 1357.0㎜ × 532.0㎜ × 30.0㎜ 
 
-### Functions
-![](https://github.com/youngji225/yj/blob/main/%EC%BA%A1%EC%B2%981.JPG)<br>
+### 2.1.3 Functions
+![](https://github.com/youngji225/yj/blob/main/2.1.3%20Functions.PNG)<br>
 
 　 | Name | Description
 :---| :--- | :---
-__A__ | __Equipotential Terminal__ | Equipotential Terminal
-__B__ | __DC Power Connector__ | DC + 24V input
-__C__ | __Generator Interface Connector__ | D-SUB 9-pin, Female
-__D__ | __LAN Port__ | <li>Gigabit Ethernet port (1000BASE-T</li><li>Communication between detector and PC</li>
-__E__ | __Status Indicator [POWER]__ | Power on/off status (Light green)
-__F__ | __Status Indicator [STATUS]__ | Standby status (Orange)
-__G__ | __Status Indicator [EXP_OK]__ | Detector communication and transmission status (Blinking blue)
+__1__ | __Main Interface Cable Port__ | <li>Used for wired connection between a detector and IO BOX.</li>
+__2&nbsp;(Top/Middle/Bottom)__ | __Status Light [Transmission]__<br>__Status Light [STATUS]__<br>Status Light [POWER]__| <li>Detector communication and transmission status (orange-green flashing)</li><br><li>Detector Boot status (orange)</li><br><li>Power on state (green)</li>
+
 
 <br>
 
-### Use Environment
+### 2.1.4 Use Environment
 
 Item | Operation | Storage & Transportation
 :---| :--- | :---
 __Temperature__ | +10&nbsp;~&nbsp;+35℃ | -15&nbsp;~&nbsp;+55℃
 __Humidity__ | 30%&nbsp;~&nbsp;85%&nbsp;(Non-condensing) | 10%&nbsp;~&nbsp;90%&nbsp;(Non-condensing)
-__Atmospheric Pressure__ | 70&nbsp;~&nbsp;106kPa | 50&nbsp;~&nbsp;106kPa
-__Shock__ | 20G | 25G
-__Vibration__ | 2G | 5G
+__Atmospheric Pressure__ | 700&nbsp;~&nbsp;1060hPa | 500&nbsp;~&nbsp;1060hPa
+__Shock__ | 1.6G | 20G
+__Vibration__ | 0.7G | 0.7G
 
-# Performance
-## FXRD-4747VA&nbsp;(Csl-type A)
-<li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard </li>
+# 3. Performance
+## 3.1 FXRD-4747VA&nbsp;(Csl-type A)
+<li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard, Gain type=1 </li>
 <li>The typical values are for reference only. </li>
-<li> Method: Set 17” x 17” area as a unit size, define top/middle/bottom position, then measure performance for each position.<br>&nbsp;&nbsp;&nbsp;&nbsp; X-ray beam should be perpendicular to the surface of detector.</li><br><br>
+
 
 
 Parameter | Unit | Minimum | Typical | Maximum
 :--- | :--- | :--- | :--- | :--- |
 __Dark Noise__ | cts | - | 4 | 5
 __Offset&nbsp;(Black image)__ | cts | 1500 | - | 3500
-__Sensitivity at G=1__ | cts/uGy | 400 | 500 | 550
+__Sensitivity at G=1__ | cts/uGy |550 | 600 | 650
+__Quantum Limited Dose__ | uGy | - | - | 0.2
+__Signal to Noise Ration__ | db | 16 | - | - |
+__Max.Exposure Level__ | uGy | 90 | - | -
+__Dynamic Range__ | a.u | 450 | - | -
+__MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 81<br>63<br>30<br>13 | 88<br>70<br>38<br>21 | -<br>-<br>-<br>-
+__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 38<br>33<br>23<br>14 | 55<br>48<br>34<br>20 | -<br>-<br>-<br>-
+
+
+<br>
+
+<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="80" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+--|:--|
+<br>
+## 3.2 FXRD-4747VA PLUS&nbsp;(Csl-type B)
+<li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard, Gain type=1 </li>
+<li>The typical values are for reference only. </li>
+
+
+
+Parameter | Unit | Minimum | Typical | Maximum
+:--- | :--- | :--- | :--- | :--- |
+__Dark Noise__ | cts | - | 4 | 5
+__Offset&nbsp;(Black image)__ | cts | 1500 | - | 3500
+__Sensitivity at G=1__ | cts/uGy |675 | 750 | 825
+__Quantum Limited Dose__ | uGy | - | - | 0.07
+__Signal to Noise Ration__ | db | 18 | - | - |
+__Max.Exposure Level__ | uGy | 72 | - | -
+__Dynamic Range__ | a.u | 1028 | - | -
+__MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 81<br>58<br>27<br>12 | 87<br>65<br>33<br>17 | -<br>-<br>-<br>-
+__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 61<br>52<br>38<br>24 | 67<br>58<br>44<br>27 | -<br>-<br>-<br>-
+
+
+<br>
+
+<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="80" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+--|:--|
+
+<br>
+
+## 3.3 FXRD-4747VB&nbsp;(Gadox)
+<li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard, Gain type=1 </li>
+<li>The typical values are for reference only. </li>
+
+
+
+Parameter | Unit | Minimum | Typical | Maximum
+:--- | :--- | :--- | :--- | :--- |
+__Dark Noise__ | cts | - | 4 | 5
+__Offset&nbsp;(Black image)__ | cts | 1500 | - | 3500
+__Sensitivity at G=1__ | cts/uGy |450 | 500 | 550
 __Quantum Limited Dose__ | uGy | - | - | 0.3
+__Signal to Noise Ration__ | db | 16 | - | - |
 __Max.Exposure Level__ | uGy | 110 | - | -
 __Dynamic Range__ | a.u | 400 | - | -
 __MTF&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 81<br>56<br>22<br>9 | 83<br>58<br>24<br>10 | -<br>-<br>-<br>-
-__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 29<br>22<br>11<br>4 | 33<br>26<br>15<br>6 | -<br>-<br>-<br>-
+__DQE&nbsp;(Top/Middle/Bottom)__ | 0.5l&nbsp;p/mm<br>1&nbsp;lp/mm<br>2&nbsp;lp/mm<br>3&nbsp;lp/mm | 30<br>22<br>12<br>4 | 33<br>26<br>15<br>6 | -<br>-<br>-<br>-
 
 
 <br>
 
-<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="50" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
+<img src="https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC4.png" width="80" height="50"/> | The formula of dynamic range is as follows: <br> $$DynamicRange=Max.Exposure Level / Quantum Limited Dose$$ |
 --|:--|
-<br>
-
-# Defect
-## Defect Type
+# 4 Defect
+## 4.1 Defect Type
 Type | Description
 :--- | :---
 __Single Defect__ | Isolated defects, adjacent pixels are normal. (Class 0)
