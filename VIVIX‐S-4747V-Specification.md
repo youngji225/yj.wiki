@@ -2,11 +2,11 @@
   <img width="550" height="550" src="https://github.com/youngji225/yj/blob/main/FXRD-4747V%20%EC%BB%A4%EB%B2%84%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg">
 </p>
 
-![](https://github.com/youngji225/yj/blob/main/%EA%B7%B8%EB%A6%BC2.png) <br>
+![](https://github.com/youngji225/yj/blob/main/CE%EB%A7%88%ED%81%AC%20%EC%9D%B4%EB%AF%B8%EC%A7%80.png) <br>
 <br>
 <br>
 <br>
-**© Vieworks. 2022 All rights reserved. <br>
+**© Vieworks. 2024 All rights reserved. <br>
 The specifications and related information in this manual may be changed without notice. Refer to Vieworks Download System (VDS) for the latest version of manuals. <br>
 Under copyright laws, this manual should not be reproduced, in whole or in part, without the written permission of Vieworks. <br>**
 <br>
@@ -29,7 +29,7 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.4 [Use Environment](###Use-Environment)<br>
 <br>
 **3. [Performance](#Performance)**<br>
-&nbsp;&nbsp;3.1 [FXRD-1751SB (Gardox)](##FXRD'-'1751SB-(Gardox))<br>
+&nbsp;&nbsp;3.1 [FXRD-4747VA (Csl-type A)](##FXRD'-'4747VA-(Csl-type A))<br>
 <br>
 **4. [Defect](#Defect)**<br>
 &nbsp;&nbsp;4.1 [Defect Type](##Defect-Type)<br>
@@ -45,11 +45,11 @@ Under copyright laws, this manual should not be reproduced, in whole or in part,
 
 # Information
 ## Document Guide
-This specifications guide is made for the service engineers who install and diagnose __VIVIX-S 1751S__ detector made by Vieworks. The field engineers in each serviced area can improve service quality by understanding various contents of this guide, which are not included in the user manual.
+This specifications guide is made for the service engineers who install and diagnose __VIVIX-S 4747V__ detector made by Vieworks. The field engineers in each serviced area can improve service quality by understanding various contents of this guide, which are not included in the user manual.
 <br>
 <br>
 ### Target
-This document is intended for customers who use the __VIVIX-S 1751S__ detector.<br><br>
+This document is intended for customers who use the __VIVIX-S 4747V__ detector.<br><br>
 ### Symbols<br>
 This product should be operated under the safety instructions with the warning or caution symbol in this manual. It is important for you to read and understand the contents to operate the products safely.<br><br>
 __Caution and Warning__<br>
@@ -91,7 +91,7 @@ __E-mail__ | [CustomerSupport@vieworks.com](mailto:CustomerSupport@vieworks.com)
 ### Specification<br>
 | Item | Specifications|
 :--- | :--- 
-__Model__ |FXRD-1751SB (Gadox)
+__Model__ |FXRD-4747VA (Gadox)
 __Image Sensor__ | TFT: a-Si (Amorphous Silicon)
 __X-ray Scintillator type__ | Gd2O2S:Tb (Gadolinium Oxysulfide)
 __Pixel Pitch__ | 0.14㎜ (140 ㎛)
@@ -157,7 +157,7 @@ __Shock__ | 20G | 25G
 __Vibration__ | 2G | 5G
 
 # Performance
-## FXRD-1751SB&nbsp;(Gadox)
+## FXRD-4747VA&nbsp;(Csl-type A)
 <li>Test Condition: RQA5, 2.5uGy, IEC 62220-1 standard </li>
 <li>The typical values are for reference only. </li>
 <li> Method: Set 17” x 17” area as a unit size, define top/middle/bottom position, then measure performance for each position.<br>&nbsp;&nbsp;&nbsp;&nbsp; X-ray beam should be perpendicular to the surface of detector.</li><br><br>
